@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deepTeal: #247c70;
+  --color-softSage: #dcede6;
+  --color-warmCream: #fff8ee;
+  --color-softCoral: #e9b7a8;
+  --color-deepCharcoal: #263a38;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #263a38;
+}
+
+html[data-text-size="small"] { font-size: 14px; }
+html[data-text-size="normal"] { font-size: 16px; }
+html[data-text-size="large"] { font-size: 18px; }
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html[data-high-contrast="true"] body {
+  --background: #ffffff;
+  --foreground: #111827;
+}
+
+html[data-high-contrast="true"] {
+  filter: contrast(1.18);
+}
+
+html[data-high-contrast="true"] a,
+html[data-high-contrast="true"] button {
+  text-decoration-thickness: 2px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid #247c70;
+  outline-offset: 2px;
+}
